@@ -251,7 +251,8 @@
       "playground/ssr-html/public/slash@3.0.0.js",
       "playground/worker/classic-worker.js",
       "playground/css/weapp.wxss",
-      "playground/import-assertion/import-assertion-dep/index.js"
+      "playground/import-assertion/import-assertion-dep/index.js",
+      "packages/vite/src/node/__tests__/plugins/fixtures/css-url-imports/nested/_collision.scss"
     ]
   },
   {
