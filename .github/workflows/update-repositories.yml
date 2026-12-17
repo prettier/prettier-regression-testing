@@ -13,11 +13,13 @@ concurrency:
 
 jobs:
   keep-scheduled-workflow-activity:
+    if: ${{ github.event_name != 'schedule' || !github.event.repository.fork }}
     permissions:
       actions: write
     uses: WaterLemons2k/scheduled-workflow-activity-action/.github/workflows/reusable.yml@v2
 
   update-repositories:
+    if: ${{ github.event_name != 'schedule' || !github.event.repository.fork }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
