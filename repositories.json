@@ -1,7 +1,7 @@
 [
   {
     "repository": "angular/angular",
-    "commit": "99535e17870888c4060674cd5f9d1c49cc46e7b7",
+    "commit": "cc84d0dcd204001988a4ff0214d71c4066f46199",
     "ignore": [
       "adev/src/content/examples/schematics-for-libraries/projects/my-lib/package.json",
       "modules/benchmarks/src/styling/ng2/index.html",
@@ -12,23 +12,23 @@
   },
   {
     "repository": "ant-design/ant-design",
-    "commit": "f26392be723ef1896457245f34e80ccefaac690c"
+    "commit": "7a7cd3d5515449c83f2716e4386d6fa99ec08701"
   },
   {
     "repository": "babel/babel",
-    "commit": "3e887fb0745da8aeaeb519a15434c189c355a2ba"
+    "commit": "7b85a57a3649f39b98bb024b200e3f42c6dc4de1"
   },
   {
     "repository": "element-plus/element-plus",
-    "commit": "3645a6bc79a8e949f8dfff04da3d643cef1fcf50"
+    "commit": "58706992265f9b6a80a4fb61b79b584cf37e38e0"
   },
   {
     "repository": "eslint/eslint",
-    "commit": "438aa9fd57d51f9b09c3d34ad5850c5b2d676329"
+    "commit": "5cf99e8431c060b154f13697ce2008e76da3d285"
   },
   {
     "repository": "excalidraw/excalidraw",
-    "commit": "4a12effe9a774816dcdaf2cd9d40adf3c246c9b5",
+    "commit": "65d0ecd9010eb5aaba3e504ca7c5bf851e36489e",
     "ignoreFile": ".eslintignore",
     "ignore": [
       "dev-docs/docs/@excalidraw/excalidraw/api/props/excalidraw-api.mdx",
@@ -39,7 +39,7 @@
   },
   {
     "repository": "facebook/docusaurus",
-    "commit": "f42dfa23cabe9be61a8e408779114bc2f424e587",
+    "commit": "bcf897286ce6c5a834f8735464f89c20532af552",
     "ignore": [
       "dist",
       "node_modules",
@@ -79,7 +79,7 @@
   },
   {
     "repository": "facebook/relay",
-    "commit": "be3b2eeaa9623c67a2b76bcfab056fe9bc29955c",
+    "commit": "5ee767860b189dde0a30c35996ae8a5f62f6ec59",
     "glob": [
       "**/*.js"
     ],
@@ -97,7 +97,7 @@
   },
   {
     "repository": "facebook/stylex",
-    "commit": "30618e370f108bcd85da06c04dae06a20d5c00fa"
+    "commit": "8aad6b615170471684021562e3898a2e0df594c9"
   },
   {
     "repository": "gitlabhq/gitlabhq",
@@ -114,11 +114,11 @@
   },
   {
     "repository": "mantinedev/mantine",
-    "commit": "49e2bcbfe10f2b231370cd7761d7e777dcca5f16"
+    "commit": "9c1cdf60622a27f69e591c21a511682977e32490"
   },
   {
     "repository": "marmelab/react-admin",
-    "commit": "4bb189f53ef7021f0a6081ce534bf3317f51b719",
+    "commit": "c197790410ba36ca98335babdf8faf436c66b67a",
     "glob": [
       "packages/*/src/**/*.{js,json,ts,tsx,css,md}",
       "examples/*/src/**/*.{js,ts,json,tsx,css,md}",
@@ -127,11 +127,11 @@
   },
   {
     "repository": "mdn/content",
-    "commit": "8ccbb2a6a7f6df549f6e594c420051b3caa145e9"
+    "commit": "7dedd04d31588c45a0b4bf296122ee7cea947592"
   },
   {
     "repository": "microsoft/vscode",
-    "commit": "8bc875a72c5ba878a8112560e861594546bdf2cc",
+    "commit": "13988223b59afe0480c2f858256f8f5c5d8c8a77",
     "ignore": [
       "**/build/*/**/*.js",
       "**/dist/**/*.js",
@@ -181,22 +181,22 @@
   },
   {
     "repository": "NG-ZORRO/ng-zorro-antd",
-    "commit": "ac8f838a2ea02d4d5c3f516146270c53092792cb"
+    "commit": "6f6780fd389f63086737137f78b0bc5ffd928f64"
   },
   {
     "repository": "prettier/prettier",
-    "commit": "182e1a3e5202925294cb91e56dc49ca13707102b"
+    "commit": "395fd1869d7207d88155f2176247fb44aced48e1"
   },
   {
     "repository": "react/metro",
-    "commit": "930f9a6df21e2d0719a43ba6c322b912c5d76ed2",
+    "commit": "51d5576fb819f12ce6d4fc341dea88d191421be5",
     "ignore": [
       "packages/metro-runtime/src/polyfills/__tests__/MetroFastRefreshMockRuntime.js"
     ]
   },
   {
     "repository": "react/react",
-    "commit": "a1612768da16aab57c3d22f0c9b338fb7fd6e826",
+    "commit": "599f5cd016e136d27f191af4312be13d20284397",
     "glob": [
       "**/*.{js,jsx,ts,tsx}"
     ],
@@ -206,34 +206,34 @@
   },
   {
     "repository": "shoelace-style/webawesome",
-    "commit": "98d8f11e09e4fa8bf5c4d230976c2cec55f6c0e6"
+    "commit": "605f941bf8d705fa160bd688c0ce86575c88fec9"
   },
   {
     "repository": "twbs/bootstrap",
-    "commit": "ace67b724759f376250f6ac0a64c7b386a27f86f"
+    "commit": "1ad03a13b2e7d34cee40289282ddbfe941108d06"
   },
   {
     "repository": "typescript-eslint/typescript-eslint",
-    "commit": "904973196321a8b480ae4da7414c7dfbd2dbc9ac",
+    "commit": "97525f8d3b946f19d0020b1a2882c2203da25b05",
     "ignore": [
       "packages/website/src/vendor/sandbox.d.ts"
     ]
   },
   {
     "repository": "ultralytics/ultralytics",
-    "commit": "41e9b50292698c3a0d76a187e521976e8b390a41"
+    "commit": "38c8245141683d6725f8aea46110bbcf4d24bd3d"
   },
   {
     "repository": "vbenjs/vue-vben-admin",
-    "commit": "a15f3bcbb5846dd9cc96b2ab5b00d75a7fe1392a"
+    "commit": "c4e924024da9ca0aca60368758f50de736ede26f"
   },
   {
     "repository": "vega/vega-lite",
-    "commit": "2e892a15c227f72022c2d7c04135e375a1bdae04"
+    "commit": "8a446fafda32d975532f3e0710e3c9064c8a0755"
   },
   {
     "repository": "vitejs/vite",
-    "commit": "10889fad8973de24900212c2c487de433aa66763",
+    "commit": "744c1c3c6a98234674b51a081467c4c17e16337f",
     "ignore": [
       "packages/*/CHANGELOG.md",
       "packages/vite/src/node/ssr/__tests__/fixtures/errors/syntax-error.*",
@@ -257,14 +257,14 @@
   },
   {
     "repository": "vuejs/core",
-    "commit": "6a04291c82f6e4f82864d5ac3b13970862d8bf91"
+    "commit": "1d11d9d02fc16658559e7ca2a625008ea1fca241"
   },
   {
     "repository": "vuejs/eslint-plugin-vue",
-    "commit": "da78ed7de9d27a1ffdb75f75349067bb7b01aa75"
+    "commit": "cf402f0aaf0c6d9d6752b1d7619775c3525dfa71"
   },
   {
     "repository": "youzan/vant",
-    "commit": "7cc499279866e74b117593abf612567d5a2eb28d"
+    "commit": "6deb2e944d956243729e56f895712a7f629ccf80"
   }
 ]
